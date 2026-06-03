@@ -1,4 +1,5 @@
 #![allow(unused)]
+
 use core::arch::asm;
 
 const SBI_SET_TIMER: usize = 0;
